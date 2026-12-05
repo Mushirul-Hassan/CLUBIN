@@ -7,6 +7,11 @@ This repository contains the **Clubin Admin Dashboard**, a web application built
 ## Live Demo
 
 [Clubin Admin Dashboard](https://clubin-eight.vercel.app/)
+Use these credentials :-
+Username : Hassan_Admin,
+Password  : Hassan@example
+
+
 
 ## Repositories
 
